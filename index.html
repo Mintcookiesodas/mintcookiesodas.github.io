@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuotaHub — AI Usage &amp; Reset Monitor for Android</title>
+  <meta name="description" content="Track AI remaining limits, 5-hour & weekly reset countdowns, usage trends, and home screen widgets via your own personal server." />
+  <style>
+    :root {
+      --bg: #080d1a;
+      --surface: rgba(19, 27, 48, 0.86);
+      --surface-solid: #131b30;
+      --border: rgba(148, 163, 209, 0.22);
+      --text: #f1f5ff;
+      --muted: #9fb0d0;
+      --accent: #60a5fa;
+      --accent-2: #a78bfa;
+      --accent-3: #34d399;
+      --badge-bg: rgba(96, 165, 250, 0.14);
+      --btn-text: #071021;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f4f7fd;
+        --surface: rgba(255, 255, 255, 0.92);
+        --surface-solid: #ffffff;
+        --border: rgba(15, 23, 42, 0.11);
+        --text: #0f172a;
+        --muted: #475569;
+        --accent: #2563eb;
+        --accent-2: #7c3aed;
+        --accent-3: #059669;
+        --badge-bg: rgba(37, 99, 235, 0.10);
+        --btn-text: #ffffff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(680px 380px at 14% 8%, rgba(56, 189, 248, 0.16), transparent 65%),
+        radial-gradient(620px 380px at 88% 18%, rgba(139, 92, 246, 0.16), transparent 65%),
+        radial-gradient(520px 340px at 50% 96%, rgba(52, 211, 153, 0.10), transparent 65%),
+        var(--bg);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.08rem;
+      letter-spacing: -0.02em;
+    }
+    .logo-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      color: #ffffff;
+      font-weight: 900;
+      font-size: 1rem;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: 0.15s ease;
+    }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+    }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 26px;
+      padding: 36px 28px;
+      backdrop-filter: blur(12px);
+      margin-bottom: 22px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--badge-bg);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      line-height: 1.24;
+      letter-spacing: -0.025em;
+    }
+    .lead {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 1.02rem;
+      max-width: 680px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 14px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: var(--surface-solid);
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .btn:hover { transform: translateY(-1px); border-color: var(--accent); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #ffffff;
+      border-color: transparent;
+    }
+    .btn-muted {
+      opacity: 0.82;
+      cursor: default;
+    }
+    .btn-muted:hover { transform: none; border-color: var(--border); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+    }
+    .card-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .notice {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 18px 20px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    .notice strong { color: var(--text); }
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      padding-top: 8px;
+    }
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover { text-decoration: underline; }
+    [data-lang="ko"] { display: none; }
+    html[lang="ko"] [data-lang="ko"] { display: block; }
+    html[lang="ko"] [data-lang="en"] { display: none; }
+    span[data-lang="ko"], a[data-lang="ko"] { display: none; }
+    html[lang="ko"] span[data-lang="ko"] { display: inline; }
+    html[lang="ko"] a[data-lang="ko"] { display: inline-flex; }
+    html[lang="ko"] span[data-lang="en"], html[lang="ko"] a[data-lang="en"] { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topbar">
+      <div class="brand">
+        <div class="logo-mark">Q</div>
+        <span>QuotaHub</span>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button id="btn-ko" class="lang-btn" type="button" onclick="setLang('ko')">한국어</button>
+        <button id="btn-en" class="lang-btn" type="button" onclick="setLang('en')">English</button>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="pill">
+        <span data-lang="en">Android Utility · Home Screen Widgets · Privacy-First</span>
+        <span data-lang="ko">Android 유틸리티 · 홈 화면 위젯 · 프라이버시 중심</span>
+      </div>
+
+      <h1 data-lang="en">Track all your AI limits &amp; reset timers in one glance.</h1>
+      <h1 data-lang="ko">여러 AI 계정의 남은 한도와 리셋 시간을 한눈에.</h1>
+
+      <p class="lead" data-lang="en">
+        QuotaHub connects exclusively to your own personal server to monitor 5-hour and weekly limits, live 1-second reset countdowns, usage trends, and home screen widgets—with zero developer-hosted central backend.
+      </p>
+      <p class="lead" data-lang="ko">
+        QuotaHub는 개발자 중앙 서버 없이 사용자 본인의 개인 서버에만 연결해 5시간·주간 한도 잔여율, 1초 실시간 리셋 카운트다운, 사용 패턴 분석, 홈 화면 위젯 3종을 한곳에서 깔끔하게 보여줍니다.
+      </p>
+
+      <div class="cta-row">
+        <span class="btn btn-primary btn-muted">
+          <span data-lang="en">Google Play — Closed Testing Soon</span>
+          <span data-lang="ko">Google Play — 비공개 테스트 준비 중</span>
+        </span>
+        <span class="btn btn-muted">
+          <span data-lang="en">ONE store — Under Review</span>
+          <span data-lang="ko">원스토어 — 심사 진행 중</span>
+        </span>
+        <a class="btn" href="https://mintcookiesodas.github.io/quotahub-privacy/privacy.html">
+          <span data-lang="en">Privacy Policy</span>
+          <span data-lang="ko">개인정보처리방침</span>
+        </a>
+        <!-- Optional: Uncomment after opening your Ko-fi page
+        <a class="btn" href="https://ko-fi.com/YOUR_HANDLE" target="_blank" rel="noopener noreferrer">
+          <span data-lang="en">Support on Ko-fi</span>
+          <span data-lang="ko">Ko-fi로 개발자 후원</span>
+        </a>
+        -->
+      </div>
+    </header>
+
+    <section class="grid">
+      <article class="card">
+        <div class="card-tag">01 · Dashboard</div>
+        <h2 data-lang="en">Unified Live Dashboard</h2>
+        <h2 data-lang="ko">실시간 통합 대시보드</h2>
+        <p data-lang="en">See 5-hour and weekly remaining headroom, 1-second reset countdowns, smart best-account recommendations, and a pinned primary account strip.</p>
+        <p data-lang="ko">5시간 한도와 주간 한도 잔여율, 1초 단위 리셋 카운트다운, 지금 쓰기 좋은 계정 자동 추천, 주력 계정 리셋 스트립을 한 화면에서 확인합니다.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-tag">02 · Widgets</div>
+        <h2 data-lang="en">3 Home Screen Widgets</h2>
+        <h2 data-lang="ko">홈 화면 위젯 3종 (2×2 · 4×2 · 4×4)</h2>
+        <p data-lang="en">Monitor quotas and labeled reset clocks right on your home screen with multi-pin filtering (up to 3 accounts), custom opacity, and glass themes.</p>
+        <p data-lang="ko">앱을 열지 않고 남은 한도와 리셋 시각을 바로 확인하며, 최대 3개 멀티 핀 고정과 투명도·글래스 스타일을 취향에 맞게 꾸밀 수 있습니다.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-tag">03 · Analytics</div>
+        <h2 data-lang="en">3-Tab History &amp; Pace Insights</h2>
+        <h2 data-lang="ko">3단 히스토리 &amp; 주간 페이스 진단</h2>
+        <p data-lang="en">Explore 24h, 7d, and 14d usage charts, active usage sessions, daily weekly-budget pace diagnostics, agent breakdown, and account comparisons.</p>
+        <p data-lang="ko">24시간·7일·14일 추이 그래프, 연속 활동 세션, 하루 주간 예산 및 4단계 주간 페이스, 에이전트 소모 분석, 계정 비교를 제공합니다.</p>
+      </article>
+
+      <article class="card">
+        <div class="card-tag">04 · Privacy &amp; Demo</div>
+        <h2 data-lang="en">One-Tap Demo Mode &amp; Bilingual</h2>
+        <h2 data-lang="ko">원탭 체험 모드 &amp; 한/영 지원</h2>
+        <p data-lang="en">Explore every screen with built-in sample data before pairing a server. Automatically matches device language with instant English / Korean switching.</p>
+        <p data-lang="ko">서버 연결 전에도 첫 화면의 원탭 체험 모드로 모든 기능을 미리 둘러볼 수 있으며, 한국어와 영어 즉시 전환을 지원합니다.</p>
+      </article>
+    </section>
+
+    <div class="notice">
+      <div data-lang="en">
+        <strong>Unofficial Independent Utility Notice:</strong> QuotaHub is developed independently by Mintcookiesoda and is not affiliated with, endorsed by, or sponsored by Google (Gemini, Antigravity) or Anthropic (Claude). All trademarks belong to their respective owners.
+      </div>
+      <div data-lang="ko">
+        <strong>비공식 독립 유틸리티 안내:</strong> QuotaHub는 Mintcookiesoda가 독립 개발한 비공식 유틸리티이며, Google(Gemini, Antigravity) 또는 Anthropic(Claude)과 제휴·후원·승인 관계가 없습니다. 모든 상표는 각 권리자에게 귀속됩니다.
+      </div>
+    </div>
+
+    <footer>
+      <span>© 2026 Mintcookiesoda · QuotaHub</span>
+      <span>
+        <a href="https://mintcookiesodas.github.io/quotahub-privacy/privacy.html">Privacy Policy / 개인정보처리방침</a>
+      </span>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var normalized = (lang === 'ko') ? 'ko' : 'en';
+      document.documentElement.lang = normalized;
+      document.getElementById('btn-ko').classList.toggle('active', normalized === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', normalized === 'en');
+    }
+    var browserLang = (navigator.language || 'en').toLowerCase();
+    setLang(browserLang.startsWith('ko') ? 'ko' : 'en');
+  </script>
+</body>
+</html>
