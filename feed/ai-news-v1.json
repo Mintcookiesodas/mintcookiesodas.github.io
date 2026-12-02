@@ -1,8 +1,135 @@
 {
-    "schema_version":  1,
-    "updated_at":  "2026-12-01T18:04:03+00:00",
-    "retention_days":  30,
-    "items":  [
-
-              ]
+  "schema_version": 1,
+  "updated_at": "2026-12-02T07:02:44+00:00",
+  "retention_days": 30,
+  "items": [
+    {
+      "event_id": "evt_e04c8a7a4d087dd0",
+      "category": "RADAR_NEWS",
+      "service_type": "CLAUDE",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🛡️ 빗장 풀린 프론티어! Claude AWS GovCloud 전격 상륙",
+      "summary_ko": "최정예 Claude 모델들이 미국 공공 보안 팀을 위해 AWS GovCloud 환경에 전격 투입됐습니다!",
+      "title_en": "🛡️ Frontier Claude Models Expand to AWS GovCloud",
+      "summary_en": "Anthropic expanded frontier Claude models to AWS GovCloud to support US public-sector cyber defense teams.",
+      "occurred_at": "2026-12-01T16:00:38+00:00",
+      "published_at": "2026-12-01T16:00:38+00:00",
+      "sources": [
+        {
+          "title": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4677350-anthropics-claude-expands-cyber-defense-reach-to-us-public-sector-security-teams"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_88113d3dda43a0d7",
+      "category": "RADAR_NEWS",
+      "service_type": "CLAUDE",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🚨 Sonnet 4.5 API 퇴장! 5.5 마이그레이션 긴급 돌입",
+      "summary_ko": "구버전 Sonnet 4.5 API가 전격 은퇴했습니다—지금 바로 최신 Claude Sonnet 5.5로 갈아타세요!",
+      "title_en": "🚨 Sonnet 4.5 API Retired — Migrate to Sonnet 5.5 Now",
+      "summary_en": "Legacy Claude Sonnet 4.5 API has officially retired. Switch your workflows to Claude Sonnet 5.5 to avoid request failures.",
+      "occurred_at": "2026-12-01T16:00:38+00:00",
+      "published_at": "2026-12-01T16:00:38+00:00",
+      "sources": [
+        {
+          "title": "Anthropic Release Notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+          "title": "ReleaseBot Updates",
+          "url": "https://releasebot.io/updates/anthropic/claude"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_363dbdd8cbfe8b26",
+      "category": "RADAR_NEWS",
+      "service_type": "CLAUDE",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "⚡ Opus 4.8 패스트 모드 삭제! 즉시 에러 발생 비상",
+      "summary_ko": "Opus 4.8 패스트 모드가 폐기되어 호출 시 즉시 에러가 발생합니다—신속히 최신 모델로 전환하세요!",
+      "title_en": "⚡ Opus 4.8 Fast Mode Removed — Immediate API Errors",
+      "summary_en": "Claude Opus 4.8 Fast Mode has been deprecated and now returns errors on invocation. Migrate promptly to the latest Opus tier.",
+      "occurred_at": "2026-12-01T16:00:38+00:00",
+      "published_at": "2026-12-01T16:00:38+00:00",
+      "sources": [
+        {
+          "title": "GitHub Changelog",
+          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+        },
+        {
+          "title": "Claude World",
+          "url": "https://claude-world.com/articles/claude-opus-4-8-fast-mode-removal/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9d14b3680dcefe4e",
+      "category": "RADAR_NEWS",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "MULTI_COMMUNITY",
+      "title_ko": "⚡ 4배 소모 악몽 끝! Antigravity 커스텀 에이전트 쿼터 원복",
+      "summary_ko": "유저들의 거센 반발 끝에 구글이 Antigravity 커스텀 에이전트 4배 소모 이슈를 서버 측에서 전격 롤백했습니다! 이제 평소처럼 1배속으로 쾌적하게 돌리세요.",
+      "title_en": "⚡ 4x Quota Drain Reverted for Antigravity Custom Agents",
+      "summary_en": "Following intense user feedback, Google rolled back the 4x quota burn issue on Antigravity custom agents server-side. Normal 1x consumption is restored.",
+      "occurred_at": "2026-12-01T08:00:38+00:00",
+      "published_at": "2026-12-01T08:00:38+00:00",
+      "sources": [
+        {
+          "title": "Find Good AI",
+          "url": "https://www.findgoodai.com/antigravity-tos-harness-4x-quota-revert/"
+        },
+        {
+          "title": "Code Refer Blog",
+          "url": "https://coderefer.com/blog/antigravity-custom-agent-quota-4x"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_65d7c7a434466b63",
+      "category": "EARLY_RESET",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "MULTI_COMMUNITY",
+      "title_ko": "🚨 긴급 풀충전 터졌다! Antigravity 한도 전격 0%→100% 리셋",
+      "summary_ko": "주간 한도가 깜짝 100%로 풀충전됐습니다! 기다릴 필요 없이 지금 바로 개발창 열고 풀악셀을 밟아보세요!",
+      "title_en": "🚨 Surprise Global Reset: Antigravity Quotas Restored to 100%",
+      "summary_en": "Users across communities confirmed an unexpected global Antigravity quota reset restoring depleted weekly limits back to 100%.",
+      "occurred_at": "2026-12-01T07:00:05+00:00",
+      "published_at": "2026-12-01T07:00:05+00:00",
+      "sources": [
+        {
+          "title": "r/google_antigravity",
+          "url": "https://www.reddit.com/r/google_antigravity/comments/1y9vqjc/gemini_reset/"
+        },
+        {
+          "title": "r/AntigravityGoogle",
+          "url": "https://www.reddit.com/r/AntigravityGoogle/comments/1y9vyt0/did_we_all_just_get_a_global_limit_reset/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2365cee3e79fef07",
+      "category": "MODEL_CATALOG",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🚨 끝판왕들의 링 아웃! Flash·Argon·GPT-OSS 퇴장",
+      "summary_ko": "주간 제한 구원투수였던 Gemini 3.8 Flash · Gemini 4 Argon · GPT-OSS 120B가 최신 Gemini 4 라인업에 자리를 넘기고 공식 은퇴했습니다!",
+      "title_en": "🚨 Lineup Shakeup: Gemini 3.8 Flash, Argon & GPT-OSS Retired",
+      "summary_en": "Antigravity officially retired Gemini 3.8 Flash, Gemini 4 Argon, and GPT-OSS 120B as the lineup transitions to the latest Gemini 4 tiers.",
+      "occurred_at": "2026-12-01T01:30:47+00:00",
+      "published_at": "2026-12-01T01:30:47+00:00",
+      "sources": [
+        {
+          "title": "Medium",
+          "url": "https://medium.com/pen-with-paper/antigravity-is-changing-its-ai-lineup-on-november-30-will-your-favorite-model-disappear-31fac273f22e"
+        },
+        {
+          "title": "GetNeoTiler",
+          "url": "https://getneotiler.com/social/d/155-gemini-4-carbon-ai-pro-unified-quota-argon-3-8-flash-leaving-antigravity-nov-30"
+        }
+      ]
+    }
+  ]
 }
