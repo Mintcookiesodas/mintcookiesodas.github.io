@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-02T07:02:44+00:00",
+  "updated_at": "2026-12-03T00:00:04+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_a4eecd26765776fd",
+      "category": "RADAR_NEWS",
+      "service_type": "GEMINI",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "⚡ 0.39초 돌파! Gemini 4 Live·실시간 통역 풀렸다",
+      "summary_ko": "Gemini Live 전 유저가 3배 빨라진 0.39초 응답과 고수준 추론·한국 등 현지 억양 음성을 바로 씁니다! 실시간 통역도 2초 미만으로 단축돼 AI Pro(90분)·Ultra(8시간) Meet에 상륙!",
+      "title_en": "⚡ Google Launches Gemini 4 Live (0.39s Audio) & Live Translate",
+      "summary_en": "Gemini 4 Live hits all Gemini Live users with 3x faster 0.39s audio, high-thinking mode, and local accents. Live Translate drops latency under 2s on Translate and Meet.",
+      "occurred_at": "2026-12-02T00:00:00+00:00",
+      "published_at": "2026-12-03T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "Google Blog - Gemini 4 Live and Gemini 4 Live Translate",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+        },
+        {
+          "title": "Google DeepMind - Gemini 4 Audio Model Card",
+          "url": "https://deepmind.google/models/model-cards/gemini-4-audio/"
+        },
+        {
+          "title": "9to5Google - Gemini 4 Live",
+          "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
+        }
+      ]
+    },
     {
       "event_id": "evt_e04c8a7a4d087dd0",
       "category": "RADAR_NEWS",
