@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T12:00:03+00:00",
+  "updated_at": "2026-12-04T12:00:04+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_e7690821f86f85d4",
+      "category": "RADAR_NEWS",
+      "service_type": "GEMINI",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "⚡ 검색 AI 모드 떡상! Gemini 4 Neon 전격 탑재",
+      "summary_ko": "구글 검색 AI 모드에 최상위 추론 모델 Gemini 4 Neon이 글로벌 풀렸어요! Pro·Ultra 구독자라면 앱 갈아탈 필요 없이 '+' 버튼에서 바로 복잡한 질문 끝장내세요!",
+      "title_en": "⚡ Gemini 4 Neon Launches Globally in Google Search AI Mode",
+      "summary_en": "Google AI Pro and Ultra subscribers can now select Gemini 4 Neon via the '+' menu in Search AI Mode for faster, web-grounded answers to complex multi-step queries.",
+      "occurred_at": "2026-12-04T00:00:00+00:00",
+      "published_at": "2026-12-04T12:00:04+00:00",
+      "sources": [
+        {
+          "title": "9to5Google",
+          "url": "https://9to5google.com/2026/12/04/gemini-4-neon-now-available-for-ai-mode-in-google-search/"
+        },
+        {
+          "title": "Search Engine Roundtable",
+          "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html"
+        },
+        {
+          "title": "JetStream Blog",
+          "url": "https://jetstream.blog/en/google-ai-mode-gemini-4-neon-rollout/"
+        }
+      ]
+    },
     {
       "event_id": "evt_55c0b12a983a71ac",
       "category": "RADAR_NEWS",
