@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T12:00:04+00:00",
+  "updated_at": "2026-12-05T00:00:04+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -26,6 +26,32 @@
         {
           "title": "JetStream Blog",
           "url": "https://jetstream.blog/en/google-ai-mode-gemini-4-neon-rollout/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3a061473db38000a",
+      "category": "RADAR_NEWS",
+      "service_type": "GEMINI",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🔥 티어 벽 뚫렸다! Chrome Auto Browse, Plus 해금",
+      "summary_ko": "Pro·Ultra 전유물이던 Chrome 자동 웹 에이전트가 미국·인도 Google AI Plus까지 풀렸어요! Chrome 144+에서 한도는 적지만 예약·폼 작성 등 다단계 작업을 업그레이드 없이 돌릴 수 있게 됐습니다!",
+      "title_en": "🔥 Chrome Auto Browse Unlocks for Google AI Plus in US & India",
+      "summary_en": "Once Pro and Ultra only, Chrome's Gemini Auto Browse agent is rolling out on Chrome 144+ to US and India AI Plus users with a smaller usage allowance.",
+      "occurred_at": "2026-12-03T00:00:00+00:00",
+      "published_at": "2026-12-05T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "androidauthority.com",
+          "url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/"
+        },
+        {
+          "title": "geekman.in",
+          "url": "https://www.geekman.in/chrome-auto-browse-google-ai-plus-india/"
+        },
+        {
+          "title": "webutility.io",
+          "url": "https://webutility.io/tool-news/chrome-auto-browse-google-ai-plus-us-india"
         }
       ]
     },
