@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T00:00:04+00:00",
+  "updated_at": "2026-12-05T22:40:04+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_49ecc7c1c7396a81",
+      "category": "EARLY_RESET",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🚨 기습 풀충전! Antigravity 500만 WAU 기념 리셋",
+      "summary_ko": "Google Antigravity 주간 활성 사용자 500만 돌파를 기념해 전 Gemini 모델 한도가 100%로 싹 풀렸어요! 정규 타이머 기다릴 필요 끝—지금 바로 풀악셀 밟으세요!",
+      "title_en": "🚨 Surprise 100% Reset! Antigravity Hits 5M Weekly Users",
+      "summary_en": "To celebrate 5 million weekly active users, Google Antigravity just reset all Gemini model quotas back to 100% ahead of schedule. Jump back in at full speed!",
+      "occurred_at": "2026-12-05T22:00:43+00:00",
+      "published_at": "2026-12-05T22:40:04+00:00",
+      "sources": [
+        {
+          "title": "r/google_antigravity: Reset for Antigravity 5 million WAU",
+          "url": "https://www.reddit.com/r/google_antigravity/comments/1ydtrcd/reset_for_antigravity_5_million_wau/"
+        },
+        {
+          "title": "r/google_antigravity: Reset Alert",
+          "url": "https://www.reddit.com/r/google_antigravity/comments/1ydtbxa/reset_alert/"
+        },
+        {
+          "title": "r/google_antigravity: New reset again",
+          "url": "https://www.reddit.com/r/google_antigravity/comments/1ydtbov/new_reset_again/"
+        }
+      ]
+    },
     {
       "event_id": "evt_e7690821f86f85d4",
       "category": "RADAR_NEWS",
