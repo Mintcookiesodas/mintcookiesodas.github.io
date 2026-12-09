@@ -1,8 +1,82 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T17:31:07+00:00",
+  "updated_at": "2026-12-09T00:00:04+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_0a278080863b7de8",
+      "category": "RADAR_NEWS",
+      "service_type": "GEMINI",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🎨 8K·투명배경 해금! Nano Banana 3 전격 출격",
+      "summary_ko": "8K 업스케일링·투명 배경·객체 편집 에디터까지 Gemini 앱에 풀렸습니다! 무료(18+)는 프롬프트당 4장, Pro·Ultra는 10장에 Docs·Slides 연동까지 싹 해금됐어요!",
+      "title_en": "🎨 Nano Banana 3 Launches With 8K Upscaling & New Image Editor",
+      "summary_en": "Nano Banana 3 adds a new Gemini image editor with 8K upscaling and transparent backgrounds. Free (18+) gets 4 images/prompt; Pro & Ultra get 10 plus Docs, Slides & Drive.",
+      "occurred_at": "2026-12-08T17:32:00+00:00",
+      "published_at": "2026-12-09T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "Google Blog",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+        },
+        {
+          "title": "9to5Google",
+          "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/"
+        },
+        {
+          "title": "PCMag",
+          "url": "https://au.pcmag.com/ai/121269/nano-banana-3-is-here-with-precise-editing-controls-for-objects-layers"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fc068fb72512e671",
+      "category": "RADAR_NEWS",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🎨 Nano Banana 3 상륙! 레이어·SVG까지 직빵 생성",
+      "summary_ko": "Nano Banana 3 is live in Antigravity's image subagent for personal Google Accounts. Generate 1K/2K assets with 3-6 layers, transparent PNGs, and editable SVG export.",
+      "title_en": "🎨 Nano Banana 3 Lands in Antigravity with Layers & SVG",
+      "summary_en": "Nano Banana 3 is live in Antigravity's image subagent for personal Google Accounts. Generate 1K/2K assets with 3-6 layers, transparent PNGs, and editable SVG export.",
+      "occurred_at": "2026-12-08T00:00:00+00:00",
+      "published_at": "2026-12-09T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "antigravity.google",
+          "url": "https://antigravity.google/blog/nano-banana-3/"
+        },
+        {
+          "title": "the-decoder.com",
+          "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bdadac07f6bb07b4",
+      "category": "RADAR_NEWS",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🔑 쿼터 숨통 트였다! v2.39 개인 Gemini API 키 해금",
+      "summary_ko": "Antigravity v2.39에서 개인 Gemini API 키(BYOK) 전격 해금—로컬 채팅을 플랜 쿼터 대신 종량제로 넘길 수 있어요! 5시간 한도 도달 시 업그레이드 유도 버그도 싹 잡혔습니다!",
+      "title_en": "🔑 Antigravity v2.39 Adds Personal Gemini API Key & Limit Fix",
+      "summary_en": "Antigravity v2.39 adds personal Gemini API key support (BYOK) to bill local chats per token off plan quota. It also fixes misleading upgrade prompts on 5-hour limits.",
+      "occurred_at": "2026-12-08T00:00:00+00:00",
+      "published_at": "2026-12-09T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "antigravity.google",
+          "url": "https://antigravity.google/docs/changelog/"
+        },
+        {
+          "title": "chromegeek.com",
+          "url": "https://www.chromegeek.com/antigravity-2-39-update/"
+        },
+        {
+          "title": "i10x.ai",
+          "url": "https://i10x.ai/news/google-antigravity-2-39-personal-gemini-api-key-quota-cost"
+        }
+      ]
+    },
     {
       "event_id": "evt_1323dcee9a7cf6f4",
       "category": "MODEL_CATALOG",
