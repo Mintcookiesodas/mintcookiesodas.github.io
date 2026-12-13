@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T06:40:58+00:00",
+  "updated_at": "2026-12-13T07:10:03+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -12,8 +12,8 @@
       "summary_ko": "Claude의 모델 라인업 또는 한도 구조 변화가 감지되었습니다.",
       "title_en": "⚡ Claude Model & Limit Update",
       "summary_en": "Model lineup or quota bucket policy update detected on Claude.",
-      "occurred_at": "2026-12-13T06:40:58+00:00",
-      "published_at": "2026-12-13T06:40:58+00:00",
+      "occurred_at": "2026-12-13T07:10:03+00:00",
+      "published_at": "2026-12-13T07:10:03+00:00",
       "sources": []
     },
     {
