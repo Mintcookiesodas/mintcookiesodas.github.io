@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T11:00:40+00:00",
+  "updated_at": "2026-12-14T18:10:03+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_dcf5de1a16ec086d",
+      "category": "MODEL_CATALOG",
+      "service_type": "GEMINI",
+      "evidence_type": "CATALOG_DIFF",
+      "title_ko": "⚡ Gemini 일반 모델·한도 정책 개편",
+      "summary_ko": "Gemini 일반의 모델 라인업 또는 한도 구조 변화가 감지되었습니다.",
+      "title_en": "⚡ Gemini Model & Limit Update",
+      "summary_en": "Model lineup or quota bucket policy update detected on Gemini.",
+      "occurred_at": "2026-12-14T18:10:03+00:00",
+      "published_at": "2026-12-14T18:10:03+00:00",
+      "sources": []
+    },
     {
       "event_id": "evt_0275b29019d31e75",
       "category": "WEEKLY_DIGEST",
