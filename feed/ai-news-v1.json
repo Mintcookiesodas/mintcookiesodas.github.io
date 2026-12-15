@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T18:10:03+00:00",
+  "updated_at": "2026-12-15T00:00:04+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -15,6 +15,32 @@
       "occurred_at": "2026-12-14T18:10:03+00:00",
       "published_at": "2026-12-14T18:10:03+00:00",
       "sources": []
+    },
+    {
+      "event_id": "evt_52cee75d6fc50d97",
+      "category": "RADAR_NEWS",
+      "service_type": "GEMINI",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🚀 한국 1차 상륙! Gemini 무료 Agent 탭 전격 해금",
+      "summary_ko": "무료 티어 대격변 터졌습니다—한국 포함 4개국에 Hydrogen 기반 Agent 탭이 풀려 Gmail·백그라운드 작업까지 자동 처리해요! Ultra 전용이던 Tasks도 190여 개국 무료 해금!",
+      "title_en": "🚀 Gemini Free Agent Tab Launches in Korea & 3 Markets",
+      "summary_en": "Google rolled out the Hydrogen-powered Gemini Agent tab free to personal accounts in the US, Canada, Australia, and South Korea, plus free Tasks in 190+ countries.",
+      "occurred_at": "2026-12-14T00:00:00+00:00",
+      "published_at": "2026-12-15T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "Gemini Release Notes",
+          "url": "https://gemini.google/release-notes/"
+        },
+        {
+          "title": "Unite.AI",
+          "url": "https://www.unite.ai/google-begins-free-gemini-agent-rollout-in-four-countries/"
+        },
+        {
+          "title": "Thurrott",
+          "url": "https://www.thurrott.com/a-i/344868/google-launches-consumer-focused-gemini-agent-in-select-markets"
+        }
+      ]
     },
     {
       "event_id": "evt_0275b29019d31e75",
