@@ -1,8 +1,52 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T00:00:04+00:00",
+  "updated_at": "2026-12-16T00:00:05+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_c7e250c6f699cec0",
+      "category": "RADAR_NEWS",
+      "service_type": "GEMINI",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🎵 5분 고음질 작곡! Lyria 4 Ultra 독점 선공개",
+      "summary_ko": "48kHz 스테레오 5분 트랙에 오디오 레퍼런스까지! Google AI Ultra 구독자라면 지금 Gemini 앱에서 Lyria 4 조기 체험 바로 돌릴 수 있어요!",
+      "title_en": "🎵 Lyria 4 early preview hits Gemini app for AI Ultra",
+      "summary_en": "Google AI Ultra subscribers now get early Gemini app access to Lyria 4, featuring 48 kHz stereo tracks up to 5 minutes, audio uploads, and structured song planning.",
+      "occurred_at": "2026-12-15T00:00:00+00:00",
+      "published_at": "2026-12-16T00:00:05+00:00",
+      "sources": [
+        {
+          "title": "blog.google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        },
+        {
+          "title": "9to5google.com",
+          "url": "https://9to5google.com/2026/12/15/lyria-4-music/"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_606fc18711a20af5",
+      "category": "RADAR_NEWS",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🚀 Workspace에 Antigravity 상륙! 최대 5배 팀 플랜",
+      "summary_ko": "회사 계정 그대로 Antigravity 돌릴 시대 열렸어요! Google Cloud 없이 Pro급 Standard·5배 쿼터 Premium과 선불 종량제, AI 허브까지 싹 풀렸습니다!",
+      "title_en": "🚀 Google Antigravity Launches on Workspace with Team & PAYG Plans",
+      "summary_en": "Workspace Business & Enterprise admins can now enable Antigravity without Google Cloud—bringing Team Standard, 5x Premium, prepaid pay-as-you-go credits, and AI discovery hub.",
+      "occurred_at": "2026-12-15T00:00:00+00:00",
+      "published_at": "2026-12-16T00:00:05+00:00",
+      "sources": [
+        {
+          "title": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/simplify-and-manage-google-antigravity-usage-for-Google-Workspace-accounts-and-explore-Google-AI-in-the-new-AI-discovery-hub.html?m=1"
+        },
+        {
+          "title": "Google Workspace Blog",
+          "url": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace?hl=en"
+        }
+      ]
+    },
     {
       "event_id": "evt_dcf5de1a16ec086d",
       "category": "MODEL_CATALOG",
