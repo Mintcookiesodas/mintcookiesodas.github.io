@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T00:00:05+00:00",
+  "updated_at": "2026-12-17T12:00:03+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_9f0fedd4e8ee0eb7",
+      "category": "RADAR_NEWS",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "⚡ 쿼터 24% 컷! Cloud팀 /swarm·Orchestrator 해금",
+      "summary_ko": "Cloud·Enterprise 팀 Antigravity에 Carbon+Hydrogen 조합 Orchestrator와 /swarm이 열렸어요! 속도 19%↑·쿼터 24% 절감은 물론, 개발자별 주간 풀링 한도 제어까지 챙겼습니다.",
+      "title_en": "⚡ Antigravity Orchestrator & /swarm Go Live for Cloud Teams",
+      "summary_en": "Google Cloud and Gemini Enterprise teams get /swarm and Gemini Orchestrator (Carbon + Hydrogen) in Antigravity, cutting quota use ~24% and speeding tasks ~19% with team caps.",
+      "occurred_at": "2026-12-16T00:00:00+00:00",
+      "published_at": "2026-12-17T12:00:03+00:00",
+      "sources": [
+        {
+          "title": "Google Cloud Blog",
+          "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team/"
+        },
+        {
+          "title": "daily.dev",
+          "url": "https://daily.dev/posts/run-swarm-and-orchestrator-in-antigravity-as-a-team-81sxrojdl"
+        },
+        {
+          "title": "welcome.ai",
+          "url": "https://www.welcome.ai/content/google-antigravity-orchestrator-cuts-coding-time-and-quota-use"
+        }
+      ]
+    },
     {
       "event_id": "evt_c7e250c6f699cec0",
       "category": "RADAR_NEWS",
