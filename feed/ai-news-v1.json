@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T00:00:04+00:00",
+  "updated_at": "2026-12-18T15:40:36+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_90d3e56c5597b79e",
+      "category": "MODEL_CATALOG",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "⚡ Hydrogen 비켜! Gemini Helium 전격 난입",
+      "summary_ko": "동일 가격($1.50/$7.50)에 즉답급 속도와 원샷 코딩까지—Hydrogen 밀어낸 Helium, 지금 Antigravity에 바로 투입하세요!",
+      "title_en": "⚡ Move Over Hydrogen! Gemini Helium Hits Antigravity",
+      "summary_en": "Replacing Hydrogen at the same $1.50/$7.50 tier with near-instant speed and snappy one-shot coding—deploy Gemini Helium in Antigravity now!",
+      "occurred_at": "2026-12-18T15:40:34+00:00",
+      "published_at": "2026-12-18T15:40:36+00:00",
+      "sources": [
+        {
+          "title": "reddit.com",
+          "url": "https://www.reddit.com/r/GeminiAI/comments/1yny1d9/helium_is_out_in_gemini/"
+        },
+        {
+          "title": "orcarouter.ai",
+          "url": "https://www.orcarouter.ai/blog/gemini-helium-vs-gemini-4-hydrogen"
+        },
+        {
+          "title": "orcarouter.ai",
+          "url": "https://www.orcarouter.ai/blog/gemini-4-release-date"
+        }
+      ]
+    },
     {
       "event_id": "evt_b0049e4362e66a66",
       "category": "MODEL_CATALOG",
