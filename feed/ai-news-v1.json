@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T19:10:45+00:00",
+  "updated_at": "2026-12-18T00:00:04+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -26,6 +26,32 @@
         {
           "title": "Replicas.dev: Antigravity CLI Reference",
           "url": "https://replicas.dev/resources/antigravity-cli"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bbb86c5473461758",
+      "category": "RADAR_NEWS",
+      "service_type": "GEMINI",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🎙️ Gemini Live 1 등판! 기존 4 Live 전격 교체",
+      "summary_ko": "70개 이상 언어와 2,000개 넘는 목소리로 무장한 Gemini Live 1이 안드로이드·iOS 앱에 풀립니다! 한층 자연스러워진 실시간 음성·영상 대화와 멀티스텝 작업 처리까지 바로 체감해 보세요!",
+      "title_en": "🎙️ Gemini Live 1 Rolls Out on Mobile, Replacing 4 Live",
+      "summary_en": "Gemini Live 1 replaces Gemini 4 Live on Android and iOS Gemini apps, AI Studio, and API. Expect 70+ languages, 2,000+ voices, clearer speech, and better multi-step tasks.",
+      "occurred_at": "2026-12-16T20:43:00+00:00",
+      "published_at": "2026-12-18T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "Google Blog — Gemini Live 1 & Duplex 1",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        },
+        {
+          "title": "Google AI Studio Changelog",
+          "url": "https://aistudio.google.com/docs/changelog"
+        },
+        {
+          "title": "9to5Google — Gemini Live 1 & Duplex 1",
+          "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/"
         }
       ]
     },
