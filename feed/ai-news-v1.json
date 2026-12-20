@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T19:40:39+00:00",
+  "updated_at": "2026-12-20T11:00:37+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_26cdd631c7523f1c",
+      "category": "WEEKLY_DIGEST",
+      "service_type": "SYSTEM",
+      "evidence_type": "WEEKLY_SUMMARY",
+      "title_ko": "📊 이번 주 AI 동향 요약 (2026-W51)",
+      "summary_ko": "Antigravity: Gemini Helium·Agent View 대거 출시, SSD 과쓰기·쿼터 불만은 여전 / Claude: AI 사전학습 차단·[bio] 오탐·CLI 버그에 클로드 불매 확산 / Gemini 일반: Gemini Helium·무료 Agent·Mac 제어 연타, 쿼터 불만 상쇄",
+      "title_en": "📊 Weekly AI Ecosystem Digest (2026-W51)",
+      "summary_en": "Antigravity: Gemini Helium & CLI Agent View Ship Amid SSD Bug Patch and Quota Backlash / Claude: AI research blocks, [bio] refusals & CLI bugs spark Claude boycott / Gemini: Google ships Gemini Helium, free Agent & Mac c",
+      "occurred_at": "2026-12-20T11:00:37+00:00",
+      "published_at": "2026-12-20T11:00:37+00:00",
+      "sources": [
+        {
+          "title": "TechPowerUp: Google Fixes Antigravity Bug That Hammered SSDs",
+          "url": "https://www.techpowerup.com/355859/google-fixes-antigravity-bug-that-hammered-ssds-with-unnecessary-writes"
+        },
+        {
+          "title": "Antigravity Blog: Agent View in Antigravity CLI",
+          "url": "https://antigravity.google/blog/agent-view-in-antigravity-cli/"
+        },
+        {
+          "title": "Anthropic: Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
     {
       "event_id": "evt_940b9bc78c146954",
       "category": "MODEL_CATALOG",
