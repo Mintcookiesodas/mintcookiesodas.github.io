@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T15:50:04+00:00",
+  "updated_at": "2026-12-21T00:00:04+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -39,6 +39,32 @@
         {
           "title": "Anthropic: Expanding our safeguards on AI research",
           "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_32a3991087ef8a80",
+      "category": "RADAR_NEWS",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🔓 유료 벽 붕괴! Remote Agents, 무료·Plus 전격 해금",
+      "summary_ko": "Pro·Ultra 전용이던 클라우드 원격 에이전트가 무료·Plus·Pro 체험 계정까지 풀렸어요! PC 꺼도 GitHub·Drive 연결해 폰·웹에서 코딩 돌릴 수 있고, 예약 자동화만 유료 유지!",
+      "title_en": "🔓 Remote Agents Unlocked for Free, AI Plus & Pro Trial Tiers",
+      "summary_en": "Google opened cloud Remote Agents to Free, AI Plus, and Pro trial accounts, letting users run tasks via web or phone with PCs off. Scheduled Automations stay paid.",
+      "occurred_at": "2026-12-20T00:00:00+00:00",
+      "published_at": "2026-12-21T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "Google Antigravity Remote Agents Documentation",
+          "url": "https://antigravity.google/docs/remote-agents/"
+        },
+        {
+          "title": "9to5Google - Google Antigravity Remote Agents",
+          "url": "https://9to5google.com/2026/12/20/google-antigravity-custom-themes-remote-agents/"
+        },
+        {
+          "title": "MLQ.ai - Google Antigravity opens Remote Agents to free u...",
+          "url": "https://mlq.ai/news/google-antigravity-adds-ai-made-custom-themes-opens-remote-agents-to-free-users/"
         }
       ]
     },
