@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T00:00:03+00:00",
+  "updated_at": "2026-12-22T16:10:04+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_eb760e51eecb34f2",
+      "category": "MODEL_CATALOG",
+      "service_type": "CLAUDE",
+      "evidence_type": "CATALOG_DIFF",
+      "title_ko": "⚡ Claude 모델·한도 정책 개편",
+      "summary_ko": "Claude의 모델 라인업 또는 한도 구조 변화가 감지되었습니다.",
+      "title_en": "⚡ Claude Model & Limit Update",
+      "summary_en": "Model lineup or quota bucket policy update detected on Claude.",
+      "occurred_at": "2026-12-22T16:10:04+00:00",
+      "published_at": "2026-12-22T16:10:04+00:00",
+      "sources": []
+    },
     {
       "event_id": "evt_74c779966d12aae4",
       "category": "MODEL_CATALOG",
