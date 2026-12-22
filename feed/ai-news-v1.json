@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T20:00:12+00:00",
+  "updated_at": "2026-12-22T00:00:03+00:00",
   "retention_days": 30,
   "items": [
     {
@@ -26,6 +26,28 @@
         {
           "title": "VentureBeat — Anthropic launches Claude Opus 5.6 and Sonn...",
           "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dfb8e2b74eb85c53",
+      "category": "RADAR_NEWS",
+      "service_type": "CLAUDE",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🎁 Claude 연말 한도 2배 잭팟! 1회 초기화까지",
+      "summary_ko": "1월 3일까지 기존 유료 플랜과 Claude Code 한도가 사실상 2배로 뻥튀기됐어요! 24일(PT) 전까지 5시간·주간 한도를 싹 비우는 1회 리셋 기회도 놓치지 마세요!",
+      "title_en": "🎁 Claude Holiday Promo: 2x Usage Limits + One-Time Reset",
+      "summary_en": "Through Jan 3, eligible paid plans get 2x effective 5-hour and weekly limits across web, apps, and Claude Code, plus a one-time manual reset until Dec 24 PT.",
+      "occurred_at": "2026-12-21T19:00:00+00:00",
+      "published_at": "2026-12-22T00:00:03+00:00",
+      "sources": [
+        {
+          "title": "claude.com — Holiday 2026 usage promotion",
+          "url": "https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion"
+        },
+        {
+          "title": "notebookcheck.net — Anthropic plays Santa with 2x Claude...",
+          "url": "https://www.notebookcheck.net/Anthropic-plays-Santa-with-2x-Claude-usage-and-a-limit-reset-but-there-is-a-catch.1485445.0.html"
         }
       ]
     },
