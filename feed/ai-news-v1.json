@@ -1,8 +1,21 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:00:03+00:00",
+  "updated_at": "2026-12-30T13:00:38+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_42efceb718e67a79",
+      "category": "MODEL_CATALOG",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "CATALOG_DIFF",
+      "title_ko": "⚡ Antigravity 모델·한도 정책 개편",
+      "summary_ko": "Antigravity의 모델 라인업 또는 한도 구조 변화가 감지되었습니다.",
+      "title_en": "⚡ Antigravity Model & Limit Update",
+      "summary_en": "Model lineup or quota bucket policy update detected on Antigravity.",
+      "occurred_at": "2026-12-30T13:00:38+00:00",
+      "published_at": "2026-12-30T13:00:38+00:00",
+      "sources": []
+    },
     {
       "event_id": "evt_48ba702872a91412",
       "category": "RADAR_NEWS",
