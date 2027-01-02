@@ -1,8 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T13:00:38+00:00",
+  "updated_at": "2027-01-02T00:00:04+00:00",
   "retention_days": 30,
   "items": [
+    {
+      "event_id": "evt_e8c38cf8cb3c09b8",
+      "category": "RADAR_NEWS",
+      "service_type": "ANTIGRAVITY",
+      "evidence_type": "OFFICIAL",
+      "title_ko": "🎉 새해 첫날 한도 잭팟! Antigravity 쿼터 긴급 리셋",
+      "summary_ko": "연말에 이어 2027년 새해 첫날부터 또 터졌습니다! Antigravity 리드 Varun Mohan이 깜짝 Gemini 쿼터 리셋을 쏘면서, 개인 플랜 유저들 한도가 즉시 풀충전됐어요.",
+      "title_en": "🎉 New Year Bonus: Antigravity Resets Gemini Quotas for 2027",
+      "summary_en": "Google Antigravity issued an unscheduled New Year's Day Gemini quota reset for personal Google AI plans. Lead Varun Mohan confirmed the refill and teased more 2027 updates.",
+      "occurred_at": "2027-01-01T14:48:00+00:00",
+      "published_at": "2027-01-02T00:00:04+00:00",
+      "sources": [
+        {
+          "title": "9to5Google: Google Antigravity 2027 Quota Reset",
+          "url": "https://9to5google.com/2027/01/01/google-antigravity-2027-quota-reset/"
+        },
+        {
+          "title": "Reddit r/google_antigravity: Possible incoming reset today",
+          "url": "https://www.reddit.com/r/google_antigravity/comments/1yz00ti/possible_incoming_reset_today/"
+        },
+        {
+          "title": "Reddit r/GeminiAI: Weekly quota reset out of nowhere",
+          "url": "https://www.reddit.com/r/GeminiAI/comments/1yz7b5u/weekly_quota_reset_out_of_nowhere/"
+        }
+      ]
+    },
     {
       "event_id": "evt_42efceb718e67a79",
       "category": "MODEL_CATALOG",
@@ -734,234 +760,6 @@
         {
           "title": "JetStream Blog",
           "url": "https://jetstream.blog/en/google-ai-mode-gemini-4-neon-rollout/"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_3a061473db38000a",
-      "category": "RADAR_NEWS",
-      "service_type": "GEMINI",
-      "evidence_type": "OFFICIAL",
-      "title_ko": "🔥 티어 벽 뚫렸다! Chrome Auto Browse, Plus 해금",
-      "summary_ko": "Pro·Ultra 전유물이던 Chrome 자동 웹 에이전트가 미국·인도 Google AI Plus까지 풀렸어요! Chrome 144+에서 한도는 적지만 예약·폼 작성 등 다단계 작업을 업그레이드 없이 돌릴 수 있게 됐습니다!",
-      "title_en": "🔥 Chrome Auto Browse Unlocks for Google AI Plus in US & India",
-      "summary_en": "Once Pro and Ultra only, Chrome's Gemini Auto Browse agent is rolling out on Chrome 144+ to US and India AI Plus users with a smaller usage allowance.",
-      "occurred_at": "2026-12-03T00:00:00+00:00",
-      "published_at": "2026-12-05T00:00:04+00:00",
-      "sources": [
-        {
-          "title": "androidauthority.com",
-          "url": "https://www.androidauthority.com/chrome-auto-browse-expands-to-ai-plus-3743070/"
-        },
-        {
-          "title": "geekman.in",
-          "url": "https://www.geekman.in/chrome-auto-browse-google-ai-plus-india/"
-        },
-        {
-          "title": "webutility.io",
-          "url": "https://webutility.io/tool-news/chrome-auto-browse-google-ai-plus-us-india"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_55c0b12a983a71ac",
-      "category": "RADAR_NEWS",
-      "service_type": "ANTIGRAVITY",
-      "evidence_type": "MULTI_COMMUNITY",
-      "title_ko": "🚨 유료 쿼터 대참사! Ultra 40% 증발·순삭 속출",
-      "summary_ko": "레딧 분석서 Ultra 주간 풀 40% 급감이 포착됐고, Pro·Ultra 곳곳서 1~3프롬프트 만에 5시간 한도 0%·주간 쿼터 반토막 제보가 쏟아지는 중! 구글 공식 입장은 아직 감감무소식이에요!",
-      "title_en": "🚨 Pro & Ultra Users Report Severe Quota Drain & 40% Pool Drop",
-      "summary_en": "Pro and Ultra users report 5-hour limits hitting 0% in 1-3 prompts and 29%-50% weekly drain per session. A Reddit audit also measured a ~40% Ultra weekly pool drop.",
-      "occurred_at": "2026-12-03T00:00:00+00:00",
-      "published_at": "2026-12-03T12:00:03+00:00",
-      "sources": [
-        {
-          "title": "Reddit — Google AI Ultra 5x plan allowance decreased by 40%",
-          "url": "https://www.reddit.com/r/GoogleGemini/comments/1ybbmor/google_ai_ultra_5x_plan_allowance_decreased_by_40/"
-        },
-        {
-          "title": "Google AI Developers Forum — Antigravity",
-          "url": "https://discuss.ai.google.dev/c/antigravity/64"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_6070cd023e9fd887",
-      "category": "RADAR_NEWS",
-      "service_type": "GEMINI",
-      "evidence_type": "OFFICIAL",
-      "title_ko": "🔥 유료 벽 무너졌다! Gemini Tasks 190개국 무료 해금",
-      "summary_ko": "기존 6개국 한정 테스트였던 백그라운드 에이전트 Tasks가 190개국 무료 유저에게 전격 풀렸어요! 유료 구독 없이도 최대 15개 작업을 동시에 돌릴 수 있게 됐습니다(EEA·스위스·영국·나이지리아 제외).",
-      "title_en": "🚀 Gemini Tasks Goes Free Across 190 Countries & Territories",
-      "summary_en": "Google unlocked Tasks in Gemini for free (18+) in 190 countries—run up to 15 concurrent background tasks with no paid plan. EEA, Switzerland, UK, and Nigeria excluded.",
-      "occurred_at": "2026-12-02T00:00:00+00:00",
-      "published_at": "2026-12-03T12:00:03+00:00",
-      "sources": [
-        {
-          "title": "androidheadlines.com",
-          "url": "https://www.androidheadlines.com/2026/12/google-gemini-tasks-free-expansion-190-countries.html"
-        },
-        {
-          "title": "webutility.io",
-          "url": "https://webutility.io/tool-news/gemini-tasks-free-190-countries-not-europe"
-        },
-        {
-          "title": "kocpc.com.tw",
-          "url": "https://en.kocpc.com.tw/archives/28576"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_a4eecd26765776fd",
-      "category": "RADAR_NEWS",
-      "service_type": "GEMINI",
-      "evidence_type": "OFFICIAL",
-      "title_ko": "⚡ 0.39초 돌파! Gemini 4 Live·실시간 통역 풀렸다",
-      "summary_ko": "Gemini Live 전 유저가 3배 빨라진 0.39초 응답과 고수준 추론·한국 등 현지 억양 음성을 바로 씁니다! 실시간 통역도 2초 미만으로 단축돼 AI Pro(90분)·Ultra(8시간) Meet에 상륙!",
-      "title_en": "⚡ Google Launches Gemini 4 Live (0.39s Audio) & Live Translate",
-      "summary_en": "Gemini 4 Live hits all Gemini Live users with 3x faster 0.39s audio, high-thinking mode, and local accents. Live Translate drops latency under 2s on Translate and Meet.",
-      "occurred_at": "2026-12-02T00:00:00+00:00",
-      "published_at": "2026-12-03T00:00:04+00:00",
-      "sources": [
-        {
-          "title": "Google Blog - Gemini 4 Live and Gemini 4 Live Translate",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
-        },
-        {
-          "title": "Google DeepMind - Gemini 4 Audio Model Card",
-          "url": "https://deepmind.google/models/model-cards/gemini-4-audio/"
-        },
-        {
-          "title": "9to5Google - Gemini 4 Live",
-          "url": "https://9to5google.com/2026/12/02/gemini-4-live/"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_e04c8a7a4d087dd0",
-      "category": "RADAR_NEWS",
-      "service_type": "CLAUDE",
-      "evidence_type": "OFFICIAL",
-      "title_ko": "🛡️ 빗장 풀린 프론티어! Claude AWS GovCloud 전격 상륙",
-      "summary_ko": "최정예 Claude 모델들이 미국 공공 보안 팀을 위해 AWS GovCloud 환경에 전격 투입됐습니다!",
-      "title_en": "🛡️ Frontier Claude Models Expand to AWS GovCloud",
-      "summary_en": "Anthropic expanded frontier Claude models to AWS GovCloud to support US public-sector cyber defense teams.",
-      "occurred_at": "2026-12-01T16:00:38+00:00",
-      "published_at": "2026-12-01T16:00:38+00:00",
-      "sources": [
-        {
-          "title": "Seeking Alpha",
-          "url": "https://seekingalpha.com/news/4677350-anthropics-claude-expands-cyber-defense-reach-to-us-public-sector-security-teams"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_88113d3dda43a0d7",
-      "category": "RADAR_NEWS",
-      "service_type": "CLAUDE",
-      "evidence_type": "OFFICIAL",
-      "title_ko": "🚨 Sonnet 4.5 API 퇴장! 5.5 마이그레이션 긴급 돌입",
-      "summary_ko": "구버전 Sonnet 4.5 API가 전격 은퇴했습니다—지금 바로 최신 Claude Sonnet 5.5로 갈아타세요!",
-      "title_en": "🚨 Sonnet 4.5 API Retired — Migrate to Sonnet 5.5 Now",
-      "summary_en": "Legacy Claude Sonnet 4.5 API has officially retired. Switch your workflows to Claude Sonnet 5.5 to avoid request failures.",
-      "occurred_at": "2026-12-01T16:00:38+00:00",
-      "published_at": "2026-12-01T16:00:38+00:00",
-      "sources": [
-        {
-          "title": "Anthropic Release Notes",
-          "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-          "title": "ReleaseBot Updates",
-          "url": "https://releasebot.io/updates/anthropic/claude"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_363dbdd8cbfe8b26",
-      "category": "RADAR_NEWS",
-      "service_type": "CLAUDE",
-      "evidence_type": "OFFICIAL",
-      "title_ko": "⚡ Opus 4.8 패스트 모드 삭제! 즉시 에러 발생 비상",
-      "summary_ko": "Opus 4.8 패스트 모드가 폐기되어 호출 시 즉시 에러가 발생합니다—신속히 최신 모델로 전환하세요!",
-      "title_en": "⚡ Opus 4.8 Fast Mode Removed — Immediate API Errors",
-      "summary_en": "Claude Opus 4.8 Fast Mode has been deprecated and now returns errors on invocation. Migrate promptly to the latest Opus tier.",
-      "occurred_at": "2026-12-01T16:00:38+00:00",
-      "published_at": "2026-12-01T16:00:38+00:00",
-      "sources": [
-        {
-          "title": "GitHub Changelog",
-          "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
-        },
-        {
-          "title": "Claude World",
-          "url": "https://claude-world.com/articles/claude-opus-4-8-fast-mode-removal/"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_9d14b3680dcefe4e",
-      "category": "RADAR_NEWS",
-      "service_type": "ANTIGRAVITY",
-      "evidence_type": "MULTI_COMMUNITY",
-      "title_ko": "⚡ 4배 소모 악몽 끝! Antigravity 커스텀 에이전트 쿼터 원복",
-      "summary_ko": "유저들의 거센 반발 끝에 구글이 Antigravity 커스텀 에이전트 4배 소모 이슈를 서버 측에서 전격 롤백했습니다! 이제 평소처럼 1배속으로 쾌적하게 돌리세요.",
-      "title_en": "⚡ 4x Quota Drain Reverted for Antigravity Custom Agents",
-      "summary_en": "Following intense user feedback, Google rolled back the 4x quota burn issue on Antigravity custom agents server-side. Normal 1x consumption is restored.",
-      "occurred_at": "2026-12-01T08:00:38+00:00",
-      "published_at": "2026-12-01T08:00:38+00:00",
-      "sources": [
-        {
-          "title": "Find Good AI",
-          "url": "https://www.findgoodai.com/antigravity-tos-harness-4x-quota-revert/"
-        },
-        {
-          "title": "Code Refer Blog",
-          "url": "https://coderefer.com/blog/antigravity-custom-agent-quota-4x"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_65d7c7a434466b63",
-      "category": "EARLY_RESET",
-      "service_type": "ANTIGRAVITY",
-      "evidence_type": "MULTI_COMMUNITY",
-      "title_ko": "🚨 긴급 풀충전 터졌다! Antigravity 한도 전격 0%→100% 리셋",
-      "summary_ko": "주간 한도가 깜짝 100%로 풀충전됐습니다! 기다릴 필요 없이 지금 바로 개발창 열고 풀악셀을 밟아보세요!",
-      "title_en": "🚨 Surprise Global Reset: Antigravity Quotas Restored to 100%",
-      "summary_en": "Users across communities confirmed an unexpected global Antigravity quota reset restoring depleted weekly limits back to 100%.",
-      "occurred_at": "2026-12-01T07:00:05+00:00",
-      "published_at": "2026-12-01T07:00:05+00:00",
-      "sources": [
-        {
-          "title": "r/google_antigravity",
-          "url": "https://www.reddit.com/r/google_antigravity/comments/1y9vqjc/gemini_reset/"
-        },
-        {
-          "title": "r/AntigravityGoogle",
-          "url": "https://www.reddit.com/r/AntigravityGoogle/comments/1y9vyt0/did_we_all_just_get_a_global_limit_reset/"
-        }
-      ]
-    },
-    {
-      "event_id": "evt_2365cee3e79fef07",
-      "category": "MODEL_CATALOG",
-      "service_type": "ANTIGRAVITY",
-      "evidence_type": "OFFICIAL",
-      "title_ko": "🚨 끝판왕들의 링 아웃! Flash·Argon·GPT-OSS 퇴장",
-      "summary_ko": "주간 제한 구원투수였던 Gemini 3.8 Flash · Gemini 4 Argon · GPT-OSS 120B가 최신 Gemini 4 라인업에 자리를 넘기고 공식 은퇴했습니다!",
-      "title_en": "🚨 Lineup Shakeup: Gemini 3.8 Flash, Argon & GPT-OSS Retired",
-      "summary_en": "Antigravity officially retired Gemini 3.8 Flash, Gemini 4 Argon, and GPT-OSS 120B as the lineup transitions to the latest Gemini 4 tiers.",
-      "occurred_at": "2026-12-01T01:30:47+00:00",
-      "published_at": "2026-12-01T01:30:47+00:00",
-      "sources": [
-        {
-          "title": "Medium",
-          "url": "https://medium.com/pen-with-paper/antigravity-is-changing-its-ai-lineup-on-november-30-will-your-favorite-model-disappear-31fac273f22e"
-        },
-        {
-          "title": "GetNeoTiler",
-          "url": "https://getneotiler.com/social/d/155-gemini-4-carbon-ai-pro-unified-quota-argon-3-8-flash-leaving-antigravity-nov-30"
         }
       ]
     }
